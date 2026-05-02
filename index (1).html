@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduMind AI — Smart School Management</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- APP SHELL -->
+<div id="app">
+
+  <!-- SIDEBAR OVERLAY -->
+  <div class="overlay" id="overlay" onclick="closeSB()"></div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">🎓</div>
+      <div>
+        <div class="logo-name">EduMind AI</div>
+        <div class="logo-sub">School Management</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+    <div class="sidebar-footer">
+      <div class="user-avatar">A</div>
+      <div>
+        <div class="user-name">Admin</div>
+        <div class="user-status"><span class="dot"></span>AI Active</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main" id="main">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-btn" onclick="toggleSB()">☰</button>
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+      </div>
+      <div class="topbar-right">
+        <button class="notif-btn" onclick="goPage('aialerts')">
+          🔔<span class="notif-dot"></span>
+        </button>
+        <button class="btn btn-primary" id="topBtn">+ Add Student</button>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div class="content" id="content"></div>
+  </main>
+
+</div>
+
+<!-- MODALS CONTAINER -->
+<div id="modals"></div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- SCRIPTS -->
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/modals.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
